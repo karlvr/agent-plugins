@@ -1,0 +1,20 @@
+{
+  "name": "karlvr",
+  "interface": {
+    "displayName": "Karl von Randow"
+  },
+  "plugins": [
+    {
+      "name": "connascence",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/karlvr/connascence.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

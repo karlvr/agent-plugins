@@ -1,0 +1,21 @@
+{
+  "name": "karlvr",
+  "owner": {
+    "name": "Karl von Randow"
+  },
+  "metadata": {
+    "description": "Agent plugins by Karl von Randow."
+  },
+  "plugins": [
+    {
+      "name": "connascence",
+      "source": {
+        "source": "github",
+        "repo": "karlvr/connascence"
+      },
+      "description": "Judge and reduce the coupling between code components with the connascence taxonomy.",
+      "category": "development",
+      "homepage": "https://github.com/karlvr/connascence"
+    }
+  ]
+}
