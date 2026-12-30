@@ -10,8 +10,8 @@
     {
       "name": "connascence",
       "source": {
-        "source": "github",
-        "repo": "karlvr/connascence"
+        "source": "url",
+        "url": "https://github.com/karlvr/connascence.git"
       },
       "description": "Judge and reduce the coupling between code components with the connascence taxonomy.",
       "category": "development",
